@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayman Naghi - Google Management Portfolio</title>
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://code.getmdl.io/1.3.0/material.indigo-pink.min.css">
+    <script defer src="https://code.getmdl.io/1.3.0/material.min.js"></script>
+    
+    <style>
+        /* Optional: Custom style for padding and a clean background */
+        .page-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .mdl-card {
+            width: 100%;
+            margin-bottom: 30px;
+        }
+        .mdl-card__title {
+            color: #fff;
+            background-color: #3f51b5; /* Primary Indigo color */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
+        
+        <header class="mdl-layout__header">
+            <div class="mdl-layout__header-row">
+                <span class="mdl-layout-title">Google Management Client Portfolio</span>
+                <div class="mdl-layout-spacer"></div>
+                <nav class="mdl-navigation mdl-layout--large-screen-only">
+                    <a class="mdl-navigation__link" href="https://aymannaghi.com/">Website</a>
+                    <a class="mdl-navigation__link" href="https://github.com/aymanaghi">GitHub Profile</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="mdl-layout__content">
+            <div class="page-content">
+                
+                <div class="mdl-typography--headline mdl-color-text--primary">
+                    Welcome to my Digital Analytics & GTM Solutions Portfolio
+                </div>
+                <p class="mdl-typography--body-1">
+                    Below are case studies demonstrating impactful solutions implemented across various client projects using Google Tag Manager, Google Analytics, and Looker Studio.
+                </p>
+                <br>
+
+                <div class="mdl-card mdl-shadow--6dp">
+                    <div class="mdl-card__title">
+                        <h2 class="mdl-card__title-text">Project 1: Advanced GA4 E-commerce Implementation</h2>
+                    </div>
+                    <div class="mdl-card__supporting-text">
+                        <p><strong>Client Type:</strong> Global B2C E-commerce Retailer</p>
+                        <p><strong>Challenge:</strong> The client needed a flawless migration from Universal Analytics to Google Analytics 4 (GA4), focusing on robust and accurate purchase event tracking and custom dimension setup.</p>
+                        <p><strong>Solution:</strong> Developed a custom GTM data layer schema and deployed all necessary purchase, add-to-cart, and view_item events through GTM. Implemented server-side tagging for improved data quality.</p>
+                        <p><strong>Key Results:</strong>
+                            <ul>
+                                <li>Reduced data loss due to ad-blockers by 15% using server-side GTM.</li>
+                                <li>Achieved 99.8% accuracy in GA4 purchase event tracking.</li>
+                                <li>Set up custom reports in Looker Studio for real-time performance review.</li>
+                            </ul>
+                        </p>
+                    </div>
+                    <div class="mdl-card__actions mdl-card--border">
+                        <a href="#looker-studio-embed" class="mdl-button mdl-button--colored mdl-js-button mdl-js-ripple-effect">
+                            View Live Performance Dashboard (Secure Link)
+                        </a>
+                        <a href="#gtm-docs" class="mdl-button mdl-button--colored mdl-js-button mdl-js-ripple-effect">
+                            View GTM Implementation Documentation
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mdl-card mdl-shadow--6dp">
+                    <div class="mdl-card__title">
+                        <h2 class="mdl-card__title-text">Project 2: Complex Form Submission and Lead Scoring</h2>
+                    </div>
+                    <div class="mdl-card__supporting-text">
+                        <p><strong>Client Type:</strong> B2B Lead Generation</p>
+                        <p><strong>Challenge:</strong> Multiple third-party forms were preventing accurate tracking of high-value leads. The goal was to unify tracking and implement a lead-scoring mechanism.</p>
+                        <p><strong>Solution:</strong> Used GTM listeners and custom JavaScript variables to normalize form submission events across all platforms. Used the data layer to push a "Lead Score" value to GA based on form complexity.</p>
+                        <p><strong>Key Results:</strong>
+                            <ul>
+                                <li>Enabled attribution tracking for all 7 primary lead forms.</li>
+                                <li>Created a clear "High-Value Lead" segment for the client's marketing team.</li>
+                            </ul>
+                        </p>
+                    </div>
+                    <div class="mdl-card__actions mdl-card--border">
+                        <a href="#lead-dashboard" class="mdl-button mdl-button--colored mdl-js-button mdl-js-ripple-effect">
+                            View Conversion Metrics (Secure Link)
+                        </a>
+                    </div>
+                </div>
+                
+                <footer class="mdl-mini-footer">
+                    <div class="mdl-mini-footer__left-section">
+                        <div class="mdl-logo">Ayman Naghi Analytics</div>
+                        <ul class="mdl-mini-footer__link-list">
+                            <li><a href="mailto:ayman@example.com">Contact</a></li>
+                            <li><a href="https://github.com/aymanaghi/google-profile-manager">Source Code</a></li>
+                        </ul>
+                    </div>
+                </footer>
+                
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
+
+
